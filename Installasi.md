@@ -1,1 +1,2 @@
 Ubah akses folder **application/cache/** dengan permission 777 untuk mengaktifkan akses cache
+sumber : https://stackoverflow.com/questions/49404650/codeigniter-fatal-error-session-start-failed-to-initialize-storage-module-u
