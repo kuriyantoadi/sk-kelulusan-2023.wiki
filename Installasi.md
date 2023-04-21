@@ -1,1 +1,1 @@
-Ubah akses folder application/cache/ dengan permission 777 untuk mengaktifkan akses cache
+Ubah akses folder **application/cache/** dengan permission 777 untuk mengaktifkan akses cache
